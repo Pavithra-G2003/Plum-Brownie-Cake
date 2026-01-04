@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plum Brownie Cake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c" alt="Plum Brownie Cake">
+        <div class="cart-icon">
+          🛒 <span id="cart-count">0</span>
+        </div>
+      </div>
+
+      <div class="product-details">
+        <h1>Plum Brownie Cake</h1>
+        <p class="price">₹99</p>
+
+        <p class="description">
+          Rich, fudgy plum brownie cake made with premium cocoa and dry fruits.
+          Perfect for dessert lovers.
+        </p>
+
+        <div class="quantity">
+          <button onclick="decrease()">-</button>
+          <span id="qty">1</span>
+          <button onclick="increase()">+</button>
+        </div>
+
+        <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- IMPORTANT -->
+  <script src="hello.js" defer></script>
+</body>
+</html>
